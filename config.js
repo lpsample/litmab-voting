@@ -48,8 +48,8 @@ const CONFIG = {
             releaseDate: "OUT OCT 17",
             lyricPreview: "Cruel girls they play for winners… Some overfit the model, some plain don't make it out",
             ameriRockScale: 1,
-            trackFile: "assets/tracks/Let's Get Away.wav"
-            // spotifyEmbed: "https://open.spotify.com/embed/track/..." // TODO: add when available
+            trackFile: "assets/tracks/Let's Get Away.wav",
+            spotifyEmbed: "https://open.spotify.com/embed/track/19WtouLpBkIHWcTN4ea3AQ?utm_source=generator&si=a67e8294b4204eb2"
         },
         {
             number: 3,
@@ -94,7 +94,7 @@ const CONFIG = {
             lyricPreview: "You broke me deep to my core knowing' you're better for, not knowing me anymore",
             ameriRockScale: 7,
             trackFile: "assets/tracks/XACTO.wav",
-            // spotifyEmbed: "https://open.spotify.com/embed/track/..." // TODO: add Spotify link when available
+            spotifyEmbed: "https://open.spotify.com/embed/track/2Y27PzKILnHQpRkeoEqsaA?utm_source=generator&si=49119a68ce674d96"
         },
         {
             number: 8,
