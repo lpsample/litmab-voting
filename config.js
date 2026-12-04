@@ -16,10 +16,10 @@ const CONFIG = {
     },
 
     // Voting Period Configuration
-    // ACTIVE - Violence releases Nov 17, voting opens Nov 17 – Dec 1
+    // ACTIVE - Straight Talk releases Dec 17, voting opens Dec 17 – Jan 1
     votingPeriod: {
-        start: "2026-11-17T00:00:00-05:00",  // November 17, 2026 at Midnight (Eastern Time)
-        end: "2026-12-01T00:00:00-05:00",    // December 1, 2026 at Midnight (Eastern Time)
+        start: "2026-12-17T00:00:00-05:00",  // December 17, 2026 at Midnight (Eastern Time)
+        end: "2027-01-01T00:00:00-05:00",    // January 1, 2027 at Midnight (Eastern Time)
         nextRelease: "2026-12-17T00:00:00-05:00"  // December 17, 2026 at Midnight EST (Straight Talk)
     },
     
@@ -99,7 +99,8 @@ const CONFIG = {
         {
             number: 8,
             title: "You're Not Really From Manchester",
-            state: "votable",
+            state: "won",
+            releaseDate: "OUT JAN 17",
             lyricPreview: "You're workin' the stick shift on the M6",
             ameriRockScale: 8,
             trackFile: "assets/tracks/You're Not Really from Manchester.wav"
